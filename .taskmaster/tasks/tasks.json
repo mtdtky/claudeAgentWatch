@@ -1,0 +1,92 @@
+{
+  "master": {
+    "tasks": [
+      {
+        "id": "1",
+        "title": "Laravelプロジェクトのセットアップ",
+        "description": "Laravel 12 + PHP 8.4でプロジェクトを作成し、MySQL接続・TailwindCSS・基本ルーティングを設定する",
+        "details": "",
+        "testStrategy": "",
+        "status": "in-progress",
+        "dependencies": [],
+        "priority": "high",
+        "subtasks": [],
+        "updatedAt": "2026-06-18T11:36:13.914Z"
+      },
+      {
+        "id": "2",
+        "title": "DBマイグレーション作成",
+        "description": "projects・eventsテーブルのマイグレーションとシーダーを作成する",
+        "details": "",
+        "testStrategy": "",
+        "status": "pending",
+        "dependencies": [
+          "1"
+        ],
+        "priority": "high",
+        "subtasks": []
+      },
+      {
+        "id": "3",
+        "title": "Claude Code Hooks受信API",
+        "description": "POST /api/hooks エンドポイントを実装し、hookイベントをeventsテーブルに保存する",
+        "details": "",
+        "testStrategy": "",
+        "status": "pending",
+        "dependencies": [
+          "2"
+        ],
+        "priority": "high",
+        "subtasks": []
+      },
+      {
+        "id": "4",
+        "title": "プロジェクト一覧・詳細画面",
+        "description": "Blade+TailwindCSSでプロジェクト一覧・詳細画面を実装する",
+        "details": "",
+        "testStrategy": "",
+        "status": "pending",
+        "dependencies": [
+          "3"
+        ],
+        "priority": "high",
+        "subtasks": []
+      },
+      {
+        "id": "5",
+        "title": "task-master連携",
+        "description": "TaskMasterServiceを実装し、.taskmaster/tasks/tasks.jsonを読み取ってタスク情報を表示する",
+        "details": "",
+        "testStrategy": "",
+        "status": "pending",
+        "dependencies": [
+          "4"
+        ],
+        "priority": "medium",
+        "subtasks": []
+      },
+      {
+        "id": "6",
+        "title": "GitHub Issue連携",
+        "description": "GitHubServiceを実装し、GitHub REST APIでIssue情報を取得・表示する",
+        "details": "",
+        "testStrategy": "",
+        "status": "pending",
+        "dependencies": [
+          "4"
+        ],
+        "priority": "medium",
+        "subtasks": []
+      }
+    ],
+    "metadata": {
+      "version": "1.0.0",
+      "lastModified": "2026-06-18T11:36:13.914Z",
+      "taskCount": 6,
+      "completedCount": 0,
+      "tags": [
+        "master"
+      ]
+    }
+  }
+}

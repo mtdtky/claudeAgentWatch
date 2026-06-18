@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl -s -X POST http://localhost:8080/api/hooks -H 'Content-Type: application/json' -d \"{\\\"project\\\":\\\"claude-agent-watch\\\",\\\"event\\\":\\\"PostToolUse\\\",\\\"tool\\\":\\\"$CLAUDE_TOOL_NAME\\\"}\" > /dev/null 2>&1 || true"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl -s -X POST http://localhost:8080/api/hooks -H 'Content-Type: application/json' -d '{\"project\":\"claude-agent-watch\",\"event\":\"Stop\"}' > /dev/null 2>&1 || true"
+          }
+        ]
+      }
+    ]
+  }
+}
